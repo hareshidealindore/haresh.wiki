@@ -9,7 +9,7 @@ all
 https://github.com/chiraggude/awesome-laravel
 http://biodesignrealworld.github.io/LaravelDatabaseDesigner/
  "tymon/jwt-auth": "0.5.*",
-        "illuminate/html" : "~5.0",
+        "illuminate/html" : "~5.0",### 
         "barryvdh/laravel-debugbar": "~2.0",
         "guzzlehttp/guzzle": "~5.3|~6.0",
         "aws/aws-sdk-php": "~3.0"
